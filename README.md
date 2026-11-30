@@ -9,7 +9,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+<img data-importer="image" align="left" height="150" src="https://media.licdn.com/dms/image/v2/C4D03AQHp1a9O2TGRIQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1534160509682?e=2147483647&v=beta&t=q3K21gcujjoHUaqq9Vgwhf7Vb2DZk0UbO_HVKV-p-xE"  />
 
 ###
 
