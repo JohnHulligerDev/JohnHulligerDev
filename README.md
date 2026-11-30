@@ -23,7 +23,7 @@
 
 ###
 
-<div data-importer="socials" align="center">
+<div data-importer="socials" align="right">
   <a href="https://www.linkedin.com/in/john-hulliger-3a7100109" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="47" height="35" alt="linkedin logo"  />
   </a>
